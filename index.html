@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sheru Bhai - Trillion Dollars</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    overflow: hidden;
+  }
+
+  .logo {
+    font-size: 120px;
+    animation: roar 1.5s ease-in-out infinite alternate;
+    filter: drop-shadow(0 0 20px #ffcc00);
+    margin-bottom: 30px;
+  }
+
+  @keyframes roar {
+    from { transform: scale(1) rotate(-3deg); }
+    to { transform: scale(1.1) rotate(3deg); }
+  }
+
+  .dialog-box {
+    background: rgba(0, 0, 0, 0.7);
+    border: 4px solid #ffcc00;
+    border-radius: 20px;
+    padding: 30px 50px;
+    max-width: 700px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(255, 204, 0, 0.4);
+    position: relative;
+  }
+
+  .dialog-box::before {
+    content: "🦁 SHERU BHAI";
+    position: absolute;
+    top: -18px;
+    left: 30px;
+    background: #ffcc00;
+    color: #000;
+    font-weight: bold;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+  }
+
+  .text {
+    font-size: 28px;
+    line-height: 1.6;
+    font-weight: 600;
+  }
+
+  .highlight {
+    color: #ffcc00;
+    font-size: 36px;
+    display: block;
+    margin-top: 15px;
+    animation: money 0.8s ease-in-out infinite alternate;
+  }
+
+  @keyframes money {
+    from { transform: scale(1); text-shadow: 0 0 10px #ffcc00; }
+    to { transform: scale(1.15); text-shadow: 0 0 30px #ffcc00; }
+  }
+
+  .ghop {
+    color: #ff6b6b;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+  <div class="logo">🦁</div>
+
+  <div class="dialog-box">
+    <div class="text">
+      Arre bhai... <span class="ghop">Arban Tarban</span> <br>
+      <span class="ghop">Ghop Ghop</span> kar ke<br>
+      <span class="highlight">🔥 TRILLION DOLLARS 🔥</span>
+    </div>
+  </div>
+
+</body>
+</html>
